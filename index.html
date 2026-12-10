@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Задание к лекции 6 — вёрстка по БЭМ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+
+  <header class="header">
+    <form class="search header__search" action="#" method="get" role="search">
+      <input class="search__input" type="search" name="q" aria-label="Поиск">
+      <button class="search__button" type="submit" aria-label="Найти">
+        <svg class="search__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <circle cx="9.5" cy="9.5" r="6" fill="#bfe3f5" stroke="#1d3d57" stroke-width="2"/>
+          <line x1="14" y1="14" x2="21" y2="21" stroke="#1d3d57" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </form>
+  </header>
+
+  <div class="page__container">
+
+    <nav class="menu page__menu" aria-label="Главное меню">
+      <ul class="menu__list">
+        <li class="menu__item">
+          <a class="menu__link menu__link_active" href="#">Меню_1</a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#">Меню_2</a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#">Меню_3</a>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="gallery page__gallery" aria-label="Галерея">
+      <div class="gallery__item gallery__item_color_pink">
+        <div class="picture picture_color_pink">Рисунок</div>
+      </div>
+      <div class="gallery__item gallery__item_shifted">
+        <div class="picture picture_color_cyan">Рисунок</div>
+      </div>
+      <div class="gallery__item">
+        <div class="picture picture_color_blue">Рисунок</div>
+      </div>
+      <div class="gallery__item gallery__item_shifted">
+        <div class="picture picture_color_cyan">Рисунок</div>
+      </div>
+    </section>
+
+    <main class="page__content">
+
+      <article class="card card_picture_right">
+        <div class="card__body">
+          <h2 class="card__title">Заголовок</h2>
+          <p class="card__text"></p>
+          <a class="card__more" href="#" aria-label="Читать далее">…</a>
+        </div>
+        <div class="card__picture picture picture_color_lavender">Рисунок</div>
+      </article>
+
+      <article class="card">
+        <div class="card__body">
+          <h2 class="card__title">Заголовок</h2>
+          <p class="card__text"></p>
+          <a class="card__more" href="#" aria-label="Читать далее">…</a>
+        </div>
+      </article>
+
+      <article class="card card_picture_left">
+        <div class="card__picture picture picture_color_steel">Рисунок</div>
+        <div class="card__body">
+          <h2 class="card__title">Заголовок</h2>
+          <p class="card__text"> </p>
+          <a class="card__more" href="#" aria-label="Читать далее">…</a>
+        </div>
+      </article>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__copyright">© Бубнов Егор Алексеевич., б9124-09.03.04(5),</span>
+      <a class="footer__contacts" href="mailto:example@example.com">
+        <span class="footer__icon" aria-hidden="true">✉</span>Контакты
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
